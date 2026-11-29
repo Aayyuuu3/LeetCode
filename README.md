@@ -132,6 +132,7 @@ My LeetCode solution and DSA practice.
 | [0575-distribute-candies](https://github.com/Aayyuuu3/LeetCode/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aayyuuu3/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Aayyuuu3/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
+| [0665-non-decreasing-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0665-non-decreasing-array) |
 | [0697-degree-of-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/Aayyuuu3/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Aayyuuu3/LeetCode/tree/master/0713-subarray-product-less-than-k) |

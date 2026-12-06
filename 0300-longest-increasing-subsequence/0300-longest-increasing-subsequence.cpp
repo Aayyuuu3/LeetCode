@@ -1,16 +1,15 @@
 class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> dp(n, 1);
-        int mxlen = 1;
-        for(int i = 0; i < n; i ++){
-            for(int j = 0; j < i; j ++){
-                if(nums[i] > nums[j])
-                    dp[i] = max(dp[i], 1 + dp[j]);
-                mxlen = max(mxlen, dp[i]);
+        vector<int> lis;
+        for(int num: nums){
+            if(lis.empty() || lis.back() < num)
+                lis.push_back(num);
+            else{
+                auto it = lower_bound(lis.begin(), lis.end(), num);   // returns pointer
+                *it = num;
             }
         }
-        return mxlen;
+        return lis.size();
     }
 };

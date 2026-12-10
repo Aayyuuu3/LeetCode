@@ -130,6 +130,7 @@ My LeetCode solution and DSA practice.
 | [0503-next-greater-element-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/Aayyuuu3/LeetCode/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0518-coin-change-ii) |
+| [0529-minesweeper](https://github.com/Aayyuuu3/LeetCode/tree/master/0529-minesweeper) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Aayyuuu3/LeetCode/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/Aayyuuu3/LeetCode/tree/master/0561-array-partition) |
@@ -484,6 +485,7 @@ My LeetCode solution and DSA practice.
 | [0207-course-schedule](https://github.com/Aayyuuu3/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Aayyuuu3/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0529-minesweeper](https://github.com/Aayyuuu3/LeetCode/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/Aayyuuu3/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Aayyuuu3/LeetCode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Aayyuuu3/LeetCode/tree/master/0785-is-graph-bipartite) |
@@ -503,6 +505,7 @@ My LeetCode solution and DSA practice.
 | [0210-course-schedule-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Aayyuuu3/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Aayyuuu3/LeetCode/tree/master/0322-coin-change) |
+| [0529-minesweeper](https://github.com/Aayyuuu3/LeetCode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aayyuuu3/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Aayyuuu3/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Aayyuuu3/LeetCode/tree/master/0733-flood-fill) |
@@ -764,6 +767,7 @@ My LeetCode solution and DSA practice.
 | [0200-number-of-islands](https://github.com/Aayyuuu3/LeetCode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0289-game-of-life](https://github.com/Aayyuuu3/LeetCode/tree/master/0289-game-of-life) |
+| [0529-minesweeper](https://github.com/Aayyuuu3/LeetCode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/Aayyuuu3/LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Aayyuuu3/LeetCode/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/Aayyuuu3/LeetCode/tree/master/0931-minimum-falling-path-sum) |

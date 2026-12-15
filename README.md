@@ -193,6 +193,7 @@ My LeetCode solution and DSA practice.
 | [1528-shuffle-string](https://github.com/Aayyuuu3/LeetCode/tree/master/1528-shuffle-string) |
 | [1539-kth-missing-positive-number](https://github.com/Aayyuuu3/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Aayyuuu3/LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1626-best-team-with-no-conflicts](https://github.com/Aayyuuu3/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [1631-path-with-minimum-effort](https://github.com/Aayyuuu3/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/Aayyuuu3/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1710-maximum-units-on-a-truck](https://github.com/Aayyuuu3/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
@@ -585,6 +586,7 @@ My LeetCode solution and DSA practice.
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Aayyuuu3/LeetCode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aayyuuu3/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Aayyuuu3/LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1626-best-team-with-no-conflicts](https://github.com/Aayyuuu3/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [2140-solving-questions-with-brainpower](https://github.com/Aayyuuu3/LeetCode/tree/master/2140-solving-questions-with-brainpower) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/Aayyuuu3/LeetCode/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [3693-climbing-stairs-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/3693-climbing-stairs-ii) |
@@ -705,6 +707,7 @@ My LeetCode solution and DSA practice.
 | [1383-maximum-performance-of-a-team](https://github.com/Aayyuuu3/LeetCode/tree/master/1383-maximum-performance-of-a-team) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Aayyuuu3/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1626-best-team-with-no-conflicts](https://github.com/Aayyuuu3/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Aayyuuu3/LeetCode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1710-maximum-units-on-a-truck](https://github.com/Aayyuuu3/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -920,6 +923,7 @@ My LeetCode solution and DSA practice.
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Aayyuuu3/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Aayyuuu3/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
+| [1626-best-team-with-no-conflicts](https://github.com/Aayyuuu3/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 ## Hungarian Algorithm
 |  |
 | ------- |

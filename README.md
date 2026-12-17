@@ -142,6 +142,7 @@ My LeetCode solution and DSA practice.
 | [0697-degree-of-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/Aayyuuu3/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Aayyuuu3/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0733-flood-fill](https://github.com/Aayyuuu3/LeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Aayyuuu3/LeetCode/tree/master/0735-asteroid-collision) |
 | [0740-delete-and-earn](https://github.com/Aayyuuu3/LeetCode/tree/master/0740-delete-and-earn) |
@@ -373,6 +374,7 @@ My LeetCode solution and DSA practice.
 | [0520-detect-capital](https://github.com/Aayyuuu3/LeetCode/tree/master/0520-detect-capital) |
 | [0583-delete-operation-for-two-strings](https://github.com/Aayyuuu3/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/Aayyuuu3/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0771-jewels-and-stones](https://github.com/Aayyuuu3/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Aayyuuu3/LeetCode/tree/master/0796-rotate-string) |
 | [0859-buddy-strings](https://github.com/Aayyuuu3/LeetCode/tree/master/0859-buddy-strings) |
@@ -434,6 +436,7 @@ My LeetCode solution and DSA practice.
 | [0496-next-greater-element-i](https://github.com/Aayyuuu3/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Aayyuuu3/LeetCode/tree/master/0575-distribute-candies) |
 | [0697-degree-of-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0697-degree-of-an-array) |
+| [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0740-delete-and-earn](https://github.com/Aayyuuu3/LeetCode/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/Aayyuuu3/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Aayyuuu3/LeetCode/tree/master/0781-rabbits-in-forest) |
@@ -697,6 +700,7 @@ My LeetCode solution and DSA practice.
 | [0561-array-partition](https://github.com/Aayyuuu3/LeetCode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aayyuuu3/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Aayyuuu3/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
+| [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0881-boats-to-save-people](https://github.com/Aayyuuu3/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Aayyuuu3/LeetCode/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -1028,4 +1032,8 @@ My LeetCode solution and DSA practice.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aayyuuu3/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Trie
+|  |
+| ------- |
+| [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 <!---LeetCode Topics End-->

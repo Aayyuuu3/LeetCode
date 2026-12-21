@@ -4,7 +4,7 @@ public:
 };
 
 class Trie{
-    Node *root;
+private: Node *root;
 public:
     Trie(){
         root = new Node();
@@ -47,14 +47,14 @@ public:
 class Solution {
 public:
     int findMaximumXOR(vector<int>& nums) {
-        Trie *trie = new Trie();
+        Trie trie;
         
         for(int num: nums)
-            trie->insert(num);
+            trie.insert(num);
         
         int mx = 0;
         for(int num: nums)
-            mx = max(mx, trie->getMax(num));
+            mx = max(mx, trie.getMax(num));
 
         return mx;
     }

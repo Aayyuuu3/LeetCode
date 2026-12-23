@@ -199,6 +199,7 @@ My LeetCode solution and DSA practice.
 | [1626-best-team-with-no-conflicts](https://github.com/Aayyuuu3/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [1631-path-with-minimum-effort](https://github.com/Aayyuuu3/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/Aayyuuu3/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Aayyuuu3/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1732-find-the-highest-altitude](https://github.com/Aayyuuu3/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aayyuuu3/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -748,6 +749,7 @@ My LeetCode solution and DSA practice.
 | [0342-power-of-four](https://github.com/Aayyuuu3/LeetCode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Aayyuuu3/LeetCode/tree/master/0389-find-the-difference) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aayyuuu3/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Combinatorics
 |  |
@@ -1049,4 +1051,5 @@ My LeetCode solution and DSA practice.
 | ------- |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0720-longest-word-in-dictionary](https://github.com/Aayyuuu3/LeetCode/tree/master/0720-longest-word-in-dictionary) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 <!---LeetCode Topics End-->

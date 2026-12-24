@@ -22,6 +22,7 @@ My LeetCode solution and DSA practice.
 | [0258-add-digits](https://github.com/Aayyuuu3/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Aayyuuu3/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Aayyuuu3/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aayyuuu3/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Aayyuuu3/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Aayyuuu3/LeetCode/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/Aayyuuu3/LeetCode/tree/master/0368-largest-divisible-subset) |
@@ -771,6 +772,7 @@ My LeetCode solution and DSA practice.
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Aayyuuu3/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aayyuuu3/LeetCode/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |

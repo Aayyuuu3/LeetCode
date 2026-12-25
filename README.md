@@ -204,6 +204,7 @@ My LeetCode solution and DSA practice.
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Aayyuuu3/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1732-find-the-highest-altitude](https://github.com/Aayyuuu3/LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [1775-equal-sum-arrays-with-minimum-number-of-operations](https://github.com/Aayyuuu3/LeetCode/tree/master/1775-equal-sum-arrays-with-minimum-number-of-operations) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aayyuuu3/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Aayyuuu3/LeetCode/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
@@ -465,6 +466,7 @@ My LeetCode solution and DSA practice.
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aayyuuu3/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1512-number-of-good-pairs](https://github.com/Aayyuuu3/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Aayyuuu3/LeetCode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [1775-equal-sum-arrays-with-minimum-number-of-operations](https://github.com/Aayyuuu3/LeetCode/tree/master/1775-equal-sum-arrays-with-minimum-number-of-operations) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aayyuuu3/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Aayyuuu3/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Aayyuuu3/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -768,6 +770,7 @@ My LeetCode solution and DSA practice.
 | [0992-subarrays-with-k-different-integers](https://github.com/Aayyuuu3/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1189-maximum-number-of-balloons](https://github.com/Aayyuuu3/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/Aayyuuu3/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [1775-equal-sum-arrays-with-minimum-number-of-operations](https://github.com/Aayyuuu3/LeetCode/tree/master/1775-equal-sum-arrays-with-minimum-number-of-operations) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aayyuuu3/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Aayyuuu3/LeetCode/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -871,6 +874,7 @@ My LeetCode solution and DSA practice.
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Aayyuuu3/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1710-maximum-units-on-a-truck](https://github.com/Aayyuuu3/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1753-maximum-score-from-removing-stones](https://github.com/Aayyuuu3/LeetCode/tree/master/1753-maximum-score-from-removing-stones) |
+| [1775-equal-sum-arrays-with-minimum-number-of-operations](https://github.com/Aayyuuu3/LeetCode/tree/master/1775-equal-sum-arrays-with-minimum-number-of-operations) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aayyuuu3/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1927-sum-game](https://github.com/Aayyuuu3/LeetCode/tree/master/1927-sum-game) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Aayyuuu3/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |

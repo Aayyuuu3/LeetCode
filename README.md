@@ -66,6 +66,7 @@ My LeetCode solution and DSA practice.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aayyuuu3/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Aayyuuu3/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Aayyuuu3/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Aayyuuu3/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -425,6 +426,7 @@ My LeetCode solution and DSA practice.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aayyuuu3/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aayyuuu3/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aayyuuu3/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Aayyuuu3/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -676,6 +678,7 @@ My LeetCode solution and DSA practice.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aayyuuu3/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Aayyuuu3/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aayyuuu3/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Aayyuuu3/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |

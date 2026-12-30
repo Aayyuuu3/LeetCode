@@ -159,6 +159,7 @@ My LeetCode solution and DSA practice.
 | [0877-stone-game](https://github.com/Aayyuuu3/LeetCode/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Aayyuuu3/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/Aayyuuu3/LeetCode/tree/master/0904-fruit-into-baskets) |
+| [0916-word-subsets](https://github.com/Aayyuuu3/LeetCode/tree/master/0916-word-subsets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aayyuuu3/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/Aayyuuu3/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [0941-valid-mountain-array](https://github.com/Aayyuuu3/LeetCode/tree/master/0941-valid-mountain-array) |
@@ -397,6 +398,7 @@ My LeetCode solution and DSA practice.
 | [0791-custom-sort-string](https://github.com/Aayyuuu3/LeetCode/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/Aayyuuu3/LeetCode/tree/master/0796-rotate-string) |
 | [0859-buddy-strings](https://github.com/Aayyuuu3/LeetCode/tree/master/0859-buddy-strings) |
+| [0916-word-subsets](https://github.com/Aayyuuu3/LeetCode/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Aayyuuu3/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/Aayyuuu3/LeetCode/tree/master/0984-string-without-aaa-or-bbb) |
 | [1021-remove-outermost-parentheses](https://github.com/Aayyuuu3/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -468,6 +470,7 @@ My LeetCode solution and DSA practice.
 | [0791-custom-sort-string](https://github.com/Aayyuuu3/LeetCode/tree/master/0791-custom-sort-string) |
 | [0859-buddy-strings](https://github.com/Aayyuuu3/LeetCode/tree/master/0859-buddy-strings) |
 | [0904-fruit-into-baskets](https://github.com/Aayyuuu3/LeetCode/tree/master/0904-fruit-into-baskets) |
+| [0916-word-subsets](https://github.com/Aayyuuu3/LeetCode/tree/master/0916-word-subsets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aayyuuu3/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aayyuuu3/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1048-longest-string-chain](https://github.com/Aayyuuu3/LeetCode/tree/master/1048-longest-string-chain) |

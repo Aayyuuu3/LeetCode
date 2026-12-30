@@ -88,6 +88,7 @@ My LeetCode solution and DSA practice.
 | [0059-spiral-matrix-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/Aayyuuu3/LeetCode/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/Aayyuuu3/LeetCode/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/Aayyuuu3/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Aayyuuu3/LeetCode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -379,6 +380,7 @@ My LeetCode solution and DSA practice.
 | [0020-valid-parentheses](https://github.com/Aayyuuu3/LeetCode/tree/master/0020-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Aayyuuu3/LeetCode/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/Aayyuuu3/LeetCode/tree/master/0058-length-of-last-word) |
+| [0068-text-justification](https://github.com/Aayyuuu3/LeetCode/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/Aayyuuu3/LeetCode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Aayyuuu3/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Aayyuuu3/LeetCode/tree/master/0125-valid-palindrome) |
@@ -679,6 +681,7 @@ My LeetCode solution and DSA practice.
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aayyuuu3/LeetCode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Aayyuuu3/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0068-text-justification](https://github.com/Aayyuuu3/LeetCode/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/Aayyuuu3/LeetCode/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/Aayyuuu3/LeetCode/tree/master/0289-game-of-life) |
 | [0412-fizz-buzz](https://github.com/Aayyuuu3/LeetCode/tree/master/0412-fizz-buzz) |
